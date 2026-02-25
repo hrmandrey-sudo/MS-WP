@@ -1,0 +1,66 @@
+/* MS Connector — Admin Styles */
+
+.msc-wrap {
+    max-width: 1100px;
+}
+
+.msc-wrap .nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+
+.msc-tab-content {
+    background: #fff;
+    padding: 20px 25px;
+    border: 1px solid #ccd0d4;
+    border-top: none;
+}
+
+/* Log level badges */
+.msc-log-info {
+    color: #0073aa;
+    font-weight: 600;
+}
+.msc-log-warning {
+    color: #dba617;
+    font-weight: 600;
+}
+.msc-log-error {
+    color: #dc3232;
+    font-weight: 600;
+}
+.msc-log-debug {
+    color: #888;
+    font-style: italic;
+}
+
+/* Connection test */
+#msc-connection-result {
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+/* Progress areas */
+#msc-import-progress,
+#msc-stock-progress,
+#msc-brands-status {
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+/* Order meta box */
+.msc-order-meta {
+    padding: 5px 0;
+}
+.msc-order-meta p {
+    margin: 4px 0;
+}
+.msc-export-result {
+    display: inline-block;
+    margin-left: 8px;
+}
+
+/* Product tab icon */
+#woocommerce-product-data ul.wc-tabs li.msc_boxes_options a::before {
+    content: "\f480";
+    font-family: dashicons;
+}
